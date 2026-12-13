@@ -11,6 +11,7 @@
 | Проект | Что решает | Стек и проверки |
 |---|---|---|
 | **[support-bot](https://github.com/comradr/support-bot)** | Telegram-бот первой линии поддержки: отвечает строго по базе знаний (BM25), передаёт спорные и сложные обращения оператору, защищён от prompt injection | Python · aiogram 3 · Gemini API · 13 unit-тестов · 32 evals (32/32) · GitHub Actions CI |
+| **[n8n-business-workflows](https://github.com/comradr/n8n-business-workflows)** | 3 готовых n8n-сценария: квалификация лидов в CRM (Bitrix24/amoCRM), еженедельная сводка отзывов и разбор созвонов в задачи | n8n JSON · Webhook/CRM/Telegram · Python-валидатор · 5 тестов · GitHub Actions CI |
 | **[Omega](https://github.com/comradr/Omega)** | Agent Skill для проектирования ИИ-агентов и промпт-систем: требования, контракты субагентов, слепые A/B-оценки и регрессионный валидатор | Agent Skills · Python · Evals · GitHub Actions CI |
 | **[Teach (Планя)](https://github.com/comradr/Teach)** | Android-планировщик уроков на базе Gemini API с локальным хранением, шаблонами и экспортом в PDF/RTF | Kotlin · Jetpack Compose · Room · Gemini API · GitHub Actions CI |
 
